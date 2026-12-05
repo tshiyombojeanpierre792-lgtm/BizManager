@@ -93,6 +93,15 @@ canvas{height:320px;background:linear-gradient(180deg,#111722,#141923);border:1p
 @media(max-width:800px){.smart-kpis,.insight-list{grid-template-columns:1fr}}
 
 </style></head>
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("BizManager activé"))
+      .catch(error => console.log(error));
+  });
+}
+</script>
 <body>
 <header>
  <div>
